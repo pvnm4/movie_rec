@@ -165,15 +165,6 @@ App will open at `http://localhost:8501`
 
 ---
 
-## 📌 Roadmap Ideas
-
-- [ ] Add collaborative filtering using user ratings
-- [ ] Cache TMDB responses to reduce API calls
-- [ ] Add unit tests for the recommendation endpoints
-- [ ] Dockerize backend + frontend for one-command startup
-
----
-
 ## 📄 License
 
 This project is open source under the [MIT License](LICENSE).
